@@ -1,0 +1,25 @@
+# Артефакты сборки
+build/
+debug/
+release/
+*.o
+*.obj
+moc_*
+qrc_*
+ui_*
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Данные приложения, журналы и снимки экрана
+data/
+*.log
+shots/
+
+# Файлы Qt Creator / IDE
+*.user
+*.user.*
+CMakeLists.txt.user*
+.vscode/
+.idea/
